@@ -1,1 +1,1 @@
-[sidebar1](www.baidu.com)
+[sidebar1](http:www.baidu.com)
